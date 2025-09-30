@@ -1,0 +1,4 @@
+model,batch_size,iterations,total_time_s,avg_inference_time_s,total_energy_J,samples_csv
+resnet18,32,200,1.7104072570800781,0.00855203628540039,198.83452658343313,results_resnet18_samples.csv
+mobilenet_v2,32,200,2.136129140853882,0.01068064570426941,311.45149946391575,results_mobilenet_v2_samples.csv
+efficientnet_b0,32,200,2.7741942405700684,0.013870971202850342,410.38784049332145,results_efficientnet_b0_samples.csv
